@@ -37,11 +37,13 @@ Lexicon, a vocabulary.com clone, is an interactive vocabulary study and acquisit
 ## Bonus Features:
 
 ### [SuperMemo 2]
-Implement the SM-2 algorithm for spaced repetition to improve studying efficiency
+* Implement the SM-2 algorithm for spaced repetition to improve studying efficiency
 
 ### [Text-Parsed Word Lists]
-Instead of providing a list of words, users can copy-paste text to be parsed. The app will suggest words to study in order of most difficult to least difficult (as approximated by word frequency data)
+* Instead of providing a list of words, users can copy-paste text to be parsed
+* The app will suggest words to study in order of most difficult to least difficult (as approximated by word frequency data)
 
-### [Additional question types] In addition to word definition questions, quizzes will render cloze and synonym questions.
+### [Additional question types]
+* In addition to word definition questions, quizzes will render cloze and synonym questions
 
 ### [Educator Accounts] Educators can register accounts with the ability to assign lists to a class of students.
