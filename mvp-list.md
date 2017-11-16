@@ -46,4 +46,5 @@ Lexicon, a vocabulary.com clone, is an interactive vocabulary study and acquisit
 ### [Additional question types]
 * In addition to word definition questions, quizzes will render cloze and synonym questions
 
-### [Educator Accounts] Educators can register accounts with the ability to assign lists to a class of students.
+### [Educator Accounts]
+* Educators can register accounts with the ability to assign lists to a class of students.
