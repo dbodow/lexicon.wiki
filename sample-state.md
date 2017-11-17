@@ -21,6 +21,7 @@
     },
     quiz: {
       master_list: 1,
+      current_question_idx: 1
       words: [5, 24]
     }
     words: {
