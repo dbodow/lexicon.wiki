@@ -1,4 +1,4 @@
-### Component Hierarchy
+# Component Hierarchy
 
 ## Functional Component Hierarchy
 * `Root`
@@ -9,20 +9,18 @@
 
 ## NavBar
 * `NavBar`
-  * Components:
-    * `SessionButtonsContainer` > `SessionButtons`
-      * State: `session`
+  * `SessionButtonsContainer` > `SessionButtons`
+* State: `session`
 **Note:** All other components are rendered inside of `MainPage`
 
 ## Session / Sign Up Form
 * `SessionFormContainer` and `SignUpFormContainer`
-  * Components:
-    * `SessionForm` and `SignUpForm`
+  * `SessionForm` and `SignUpForm`
 * Route: `/#/login` and `/#/signup`
 * State: `errors.login` and `errors.signup`
 
 ## Quizzes
-* c.f. (https://www.vocabulary.com/play/)
+* c.f. https://www.vocabulary.com/play/
 
 ### Quiz Question Phase
 
@@ -42,8 +40,10 @@
 * State: `quiz`, `words[id]`, `ui`
 
 ## Words
+c.f. https://www.vocabulary.com/dictionary/
+n.b. real-time search results outside of the user's lists will not be possible while using rate-limited external apis; real-time search results will only show user's list words and then suggest a broader search if empty
 
-### Word Search (real-time search also functions as word show; the page content is populated during search)
+### Word Search
 * `WordSearchContainer
   * `WordSearchContent`
     * `WordSearchResultIndex`
@@ -51,14 +51,37 @@
     * `WordDefinitionsIndex`
       * `WordDefinitionsIndexItem`
 * Routes: `#/lookup`, `#/lookup/:word`
-* 
+* State: `words`, `ui`
 
 ## Lists
+c.f. https://www.vocabulary.com/lists/
+
+### Lists Index
+* Routes: `#/lists`
+* State: `lists`, `ui`
 
 ### List Search (not real-time; get request on form submission)
+* `ListSearchBar`
+* Routes: `#/lists/:list_id` (component on show page)
+* State: `lists`, `words[:id]`, `ui`
 
+### List Show
+* `ListIndexContainer`
+  * `ListIndex`
+    * `ListIndexItem`
+* Routes: `#/lists/:list_id`
+* State: `lists`, `words[:id]`, `ui`
 
+### New List Form 
+**Enter Words Phase**
+* `NewListFormContainer`
+  * `NewListForm`
+* Routes: `#/lists/new`
+* State: `ui`
 
-### New List Form
-
-## List Show
+**Select Words Phase**
+* `WordSelectionIndexContainer`
+  * `WordSelectionIndex`
+    * `WordSelectionIndexItem`
+* Routes: `#/lists/new/confirm`
+* State: `ui`, `words`
