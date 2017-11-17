@@ -57,6 +57,9 @@ n.b. real-time search results outside of the user's lists will not be possible w
 c.f. https://www.vocabulary.com/lists/
 
 ### Lists Index
+* `ListIndexContainer`
+  * `ListIndex`
+    * `ListIndexItem`
 * Routes: `#/lists`
 * State: `lists`, `ui`
 
@@ -66,9 +69,9 @@ c.f. https://www.vocabulary.com/lists/
 * State: `lists`, `words[:id]`, `ui`
 
 ### List Show
-* `ListIndexContainer`
-  * `ListIndex`
-    * `ListIndexItem`
+* `ListShowContainer`
+  * `ListShowWordIndex`
+    *`ListShowWordIndexItem`
 * Routes: `#/lists/:list_id`
 * State: `lists`, `words[:id]`, `ui`
 
