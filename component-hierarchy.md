@@ -40,7 +40,7 @@
 * State: `quiz`, `words[id]`, `ui`
 
 ## Words
-c.f. https://www.vocabulary.com/dictionary/
+c.f. https://www.vocabulary.com/dictionary/  
 n.b. real-time search results outside of the user's lists will not be possible while using rate-limited external apis; real-time search results will only show user's list words and then suggest a broader search if empty
 
 ### Word Search
