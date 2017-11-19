@@ -1,5 +1,7 @@
 # Wireframes
 
+Download wireframes [here](https://github.com/dbodow/lexicon/tree/master/wireframes).
+
 ## Top Level Functional Components
 ![Top Level Functional Components](/dbodow/lexicon/blob/master/wireframes/LexiconWireframes.jpg)
 
