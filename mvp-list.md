@@ -22,13 +22,13 @@ Lexicon, a vocabulary.com clone, is an interactive vocabulary study and acquisit
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. [Quiz]
+### 6. [Quiz]
 * Users can take quizzes selecting word definitions to study words on their lists. After each question, users can view information about the word, and after the quiz, users can view a brief report on their progress.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. [Report]
+### 7. [Report]
 * Users can see statistics of their mastery of various words, including a list of mastered words and a list of trouble words.
 * Adequate styling
 * Smooth, bug-free navigation
