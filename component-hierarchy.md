@@ -86,3 +86,13 @@ c.f. https://www.vocabulary.com/lists/
       * `QuizWordIndexItem`
 * Route: `/#/quiz`
 * State: `quiz`, `words[id]`, `ui`
+
+## User Progrss
+* `ProgressReportContainer` (provides `words` and `lists` state)
+  * `ProgressReport`
+    * `ListProgressIndex`
+      * `ListProgrssIndexItem`
+    * `TroubleWordIndex`
+      * `TroubleWordIndexItem`
+    * `MasteredWordIndex`
+      * `MasteredWordIndexItem`
