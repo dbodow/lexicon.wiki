@@ -2,16 +2,16 @@
 
 ## Users
 `users`
-| column name | data type | details |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `username` | string | not null, indexed, unique |
-| `password_digest` | string | not null |
-| `session_token` | string | not null |
-| `points` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
 
+| column name | data type | details | 
+|-------------|:-----------:|---------| 
+| `id` | integer | not null, primary key | 
+| `username` | string | not null, indexed, unique | 
+| `password_digest` | string | not null | 
+| `session_token` | string | not null | 
+| `points` | integer | not null | 
+| `created_at` | datetime | not null | 
+| `updated_at` | datetime | not null | 
 
 ## Words
 
@@ -20,8 +20,9 @@ Words will be queried from two api calls to a [data source](http://www.developer
 Since words can have one top_example from the data source, but many definitions, words will be stored with an example, in one table, and will associate to a separate definitions table.
 
 `words`
+
 | column name | data type | details |
-|---|---|---|
+|---|:---:|---|
 | `id` | integer | not null, primary key |
 | `word` | string | not null, indexed, unique |
 | `top_example` | string | not null |
@@ -30,6 +31,7 @@ Since words can have one top_example from the data source, but many definitions,
 | `updated_at` | datetime | not null |
 
 `definitions`
+
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
@@ -42,6 +44,7 @@ Since words can have one top_example from the data source, but many definitions,
 
 ## Lists
 `lists`
+
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
@@ -52,6 +55,7 @@ Since words can have one top_example from the data source, but many definitions,
 ## Joins Tables
 
 `listwords`
+
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
@@ -59,6 +63,7 @@ Since words can have one top_example from the data source, but many definitions,
 | `word_id` | integer | not null, indexed |
 
 `userlists`
+
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
