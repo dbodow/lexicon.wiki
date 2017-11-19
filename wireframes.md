@@ -4,6 +4,7 @@
 ![Top Level Functional Components](/dbodow/lexicon/blob/master/wireframes/LexiconWireframes.jpg)
 
 ## New User / New Session
+![New User or New Session](/dbodow/lexicon/blob/master/wireframes/LexiconWireframes1.jpg)
 
 ## Word Lookup
 
