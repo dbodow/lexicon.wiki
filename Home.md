@@ -9,4 +9,4 @@ Welcome to the lexicon wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes) (not yet drawn)
++ [Wireframes](wireframes)
