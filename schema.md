@@ -3,7 +3,7 @@
 ## Users
 `users`
 | column name | data type | details |
-|---:|:---:|---|
+|---|---|---|
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
@@ -15,13 +15,13 @@
 
 ## Words
 
-Words will be queried from two api calls to a [data source](developer.wordnik.com/docs.html): one call for a top example, and another call for a list of appropriate definitions. After a word has been queried once, it will be cached in the database; during word lookup and list creation, Lexicon will first search the database for an appropriate word, and if one is not found, initiate an api request to the data source. The source material will be stored to allow for proper attribution. This way, external api request volume will be minimized, peaking only for new list creation.
+Words will be queried from two api calls to a [data source](http://www.developer.wordnik.com/docs.html): one call for a top example, and another call for a list of appropriate definitions. After a word has been queried once, it will be cached in the database; during word lookup and list creation, Lexicon will first search the database for an appropriate word, and if one is not found, initiate an api request to the data source. The source material will be stored to allow for proper attribution. This way, external api request volume will be minimized, peaking only for new list creation.
 
 Since words can have one top_example from the data source, but many definitions, words will be stored with an example, in one table, and will associate to a separate definitions table.
 
 `words`
 | column name | data type | details |
-|---|:---:|---|
+|---|---|---|
 | `id` | integer | not null, primary key |
 | `word` | string | not null, indexed, unique |
 | `top_example` | string | not null |
