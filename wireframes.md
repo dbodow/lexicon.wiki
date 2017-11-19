@@ -1,6 +1,7 @@
 # Wireframes
 
 ## Top Level Functional Components
+![Top Level Functional Components](/dbodow/lexicon/blob/master/wireframes/LexiconWireframes.jpg)
 
 ## New User / New Session
 
