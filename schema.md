@@ -33,10 +33,10 @@ Since words can have many definitions and examples, words, examples, and definit
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
-| `word_id` | integer | not null, indexed |
 | `pos` | string | not null |
-| `definition` | string | not null |
+| `definition` | string | not null, unique |
 | `attribution` | string |  |
+| `word_id` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -45,9 +45,9 @@ Since words can have many definitions and examples, words, examples, and definit
 | column name | data type | details |
 |---|:---:|---|
 | `id` | integer | not null, primary key |
-| `word_id` | integer | not null, indexed |
-| `example` | string | not null |
+| `example` | string | not null, unique |
 | `example_source` | string |  |
+| `word_id` | integer | not null, indexed |
 
 ## Lists
 `lists`
