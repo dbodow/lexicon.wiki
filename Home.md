@@ -2,7 +2,7 @@ Welcome to the lexicon wiki!
 
 # Lexicon Proposal
 
-[Lexicon Heroku](https://lexiconly.herokuapp.com/#/) (not yet deployed)
+[Lexicon Heroku](https://lexiconly.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
