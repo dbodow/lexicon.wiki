@@ -10,10 +10,7 @@
 
 ### Session
 * `POST /api/session` - log in
-* `DELET /api/session` - log out
-
-### Quizzes
-* `GET /api/quiz` - generate a new quiz
+* `DELETE /api/session` - log out
 
 ### Words
 * `GET /api/words` - return relevant words (filtered by `data`/`params`)
@@ -26,6 +23,9 @@
 * `POST /api/lists` - create a list
 * `PATCH /api/lists` - update a list
 * `DELETE /api/lists` - remove a list
+
+### Quizzes
+* `GET /api/quiz` - generate a new quiz
 
 ## Frontend Routes
 * `/#/login`
