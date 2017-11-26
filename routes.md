@@ -18,7 +18,7 @@
 ### Words
 * `GET /api/words` - return relevant words (filtered by `data`/`params`)
 * `GET /api/words/:word` - return word data matching a given word
-* `PATCH /api/words/:word` - update a word (will only permit update of mastery level)
+* `PATCH /api/words/:word` - update a word (will only permit update of mastery level; bonus feature)
 
 ### Lists
 * `GET /api/lists` - return list (filtered by `data`/`params`; mostly just the user's lists)
