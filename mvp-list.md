@@ -10,31 +10,37 @@ Lexicon, a vocabulary.com clone, is an interactive vocabulary study and acquisit
 
 ### 3. Hosting on Heroku
 
-### 4. [Word Lookup] 
-* Users can look up words and view key information about each word (including definitions, examples, and user's mastery of the word)
+### 4. [Word Lookup - Word Show]
+* Users can view key information about any word (including definitions, examples, and part of speech)
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. [Lists]
+### 5. [Word Lookup - Word Search] 
+* Users can look up words and see possible results for a dictionary search query
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 6. [Lists]
 * Users can create and manage lists of words to study that are associated with their account
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. [Quiz]
+### 7. [Quiz]
 * Users can take quizzes selecting word definitions to study words on their lists. After each question, users can view information about the word, and after the quiz, users can view a brief report on their progress.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 7. [Report]
+## Bonus Features:
+
+### [Report]
 * Users can see statistics of their mastery of various words, including a list of mastered words and a list of trouble words.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-
-## Bonus Features:
 
 ### [SuperMemo 2]
 * Implement the SM-2 algorithm for spaced repetition to improve studying efficiency
